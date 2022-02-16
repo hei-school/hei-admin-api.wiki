@@ -12,3 +12,5 @@ As our custom checkstyle doesn't fix automatically warnings and errors, you shou
 * Use single class import = ✅
 * Class count to use import "*" = 99
 * Static class count to use import "*" = 99
+3. In **Wrapping and braces**
+* Hard wrap at = 100 (Line length <= 100 characters)
