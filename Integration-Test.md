@@ -15,7 +15,7 @@ Actually, related to [#10](https://github.com/hei-school/hei-admin-api/issues/10
 
 ![Cognito Token](https://user-images.githubusercontent.com/88628732/154957175-1b2781c3-fb95-4c37-b7eb-4293bbd18f6d.png)
 
-**Note : A authentication token expires every 24 hours**
+**Note : An authentication token expires every 24 hours**
 
 ## Sentry 
 It's an open-source error tracking with full stacktraces & asynchronous context ([https://sentry.io](https://sentry.io)).
