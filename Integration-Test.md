@@ -4,7 +4,7 @@ All environment variables that should be configured are found in [src/main/resou
 
 ## Cognito
 
-* Actually, related to [#10](https://github.com/hei-school/hei-admin-api/issues/10), only Pro version of Localstack provides automatically authentication token used during tests. In that case, we should set manually the `test.aws.cognito.idToken` variable and its value. This value can be obtained by the following process :
+* Actually, only Pro version of Localstack provides automatically authentication token used during tests (related to [#10](https://github.com/hei-school/hei-admin-api/issues/10)). In that case, we should set manually the `test.aws.cognito.idToken` variable and its value. This value can be obtained by the following process :
 
 Authenticate as "test+ryan@hei.school" in : [HEI Admin UI](https://dev.admin.hei.school) (Contact us to contact@hei.school for password)
 ![image](https://user-images.githubusercontent.com/88628732/154954195-6ca1f659-c11a-4f49-a563-35ceb061dec2.png)
